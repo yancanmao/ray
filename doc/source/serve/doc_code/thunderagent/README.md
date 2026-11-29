@@ -41,3 +41,8 @@ cache (2,048 blocks); the benchmark used 8,192 as the maximum model length.
 For an identical-history comparison, initialize both tool environments with the
 same Git revision and file timestamps. File timestamps are visible to agent
 commands such as `ls -la`.
+
+The [SWE-bench Verified benefit benchmark](https://github.com/vLLM-HUST/vllm-hust-benchmark/pull/800)
+compares this integration with direct Ray model slots and native vLLM. It includes
+held-out patch grading, high-concurrency paired runs with identical agent actions,
+engine KV and prefix-cache metrics, and a separate cohort of 28 distinct issues.
