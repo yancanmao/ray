@@ -46,3 +46,6 @@ The [SWE-bench Verified benefit benchmark](https://github.com/vLLM-HUST/vllm-hus
 compares this integration with direct Ray model slots and native vLLM. It includes
 held-out patch grading, high-concurrency paired runs with identical agent actions,
 engine KV and prefix-cache metrics, and a separate cohort of 28 distinct issues.
+
+Development of the configuration-selected adapter is tracked separately in
+[the program placement interface and acceptance stages](program_placement/DESIGN.md).
