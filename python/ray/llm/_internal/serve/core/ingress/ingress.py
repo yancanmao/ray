@@ -235,7 +235,7 @@ def make_fastapi_ingress(
 @asynccontextmanager
 async def router_request_timeout(timeout_duration: float):
     try:
-        async with timeout(timeout_duration):
+        async with timeout(None if timeout_duration == -1 else timeout_duration):
             yield
     except asyncio.TimeoutError as e:
         raise OpenAIHTTPException(
